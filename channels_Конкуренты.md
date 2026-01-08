@@ -1,0 +1,82 @@
+# Каналы из папки «Конкуренты»
+
+- **CardReview** — cardreview
+- **marinasfinds** — marinasfinds
+- **MOMMY с калькулятором 🍼🧮** — kopimandplatim
+- **Moneyhack** — moneyhack
+- **Olesya Orlova** — ole_op
+- **PRO СКИДКИ🛍️** — skidkaex
+- **Sveta Economy** — sveta_economy
+- **TAX LOVER | Налоги. Вычеты. Льготы** — taxloover
+- **А ВЫ ОБ ЭТОМ ЗНАЛИ? С Ann📝** — annetta_planeta
+- **Будет вкусно!🥗** — prigotovim_vkusno
+- **Быстро и вкусно 😋🥑** — bistroivkusno2002
+- **варю компотик** — kompotik
+- **Вечером на кухне думаю о ремонте** — remont_design_home
+- **ВЯЖУ И ПИШУ** — vyzjuipishu
+- **Готовим с любовью 🍽** — Gotovka_Receptq
+- **Девушка с Деньгами** — devushkasdengami
+- **Деньги есть/Личный бюджет в декрете** — moneycorgi
+- **Дневник современной ДОМОХОЗЯЙКИ ✨ свечная фея 🤍** — lyubashashcherbinka
+- **Дневник трат жены программиста** — programmerwife_diary
+- **Долгов на миллионы** — mnogo_dolgov
+- **Домашние Хитрости | Лайфхаки** — heetrost
+- **Домашние хлопоты-Лёлишны** — domahnue_hlopotu
+- **Домашние цветы** — dom_cvet
+- **ДОМАШНЯЯ КУХНЯ & ВСЕГДА ВКУСНО** — homrecipe
+- **Женская психология** — yourpsycho
+- **ЖЕНСКИЕ ПОСИДЕЛКИ🍷❤** — jenskie_posidelki
+- **Женские хитрости 💃** — modniishopp
+- **Жизнь Кати | Сериал без сценария** — katya_money
+- **Идеи для хозяйки** — ideidlhoz
+- **Ира| Новый взгляд на жизнь и бюджет 🧩** — turkina23
+- **Катины копилки** — rublikati
+- **Катькало** — Juliacatcalo
+- **Книга рецептов** — kniga_receptov_tg
+- **Копим на мечты вместе 💸** — vpered_k_methte
+- **Королевы на все руки** — korolevyumejytvse
+- **Кредитный круговорот** — kreditzakreditom
+- **Крис печатает...** — krisistyping
+- **Лайфхакер | Полезные советы** — lifeHow
+- **Лайфхаки | Livehacker** — livefaker
+- **Лайфхаки Мастер классы Рукоделие** — Rukodelnize_v_help
+- **Лайфхаки своими руками | HAND HACK** — handhack
+- **ЛЮБЯ🌷МЕНЯЕМ СЕБЯ** — lubyamenyaemsebya
+- **МАДАМ ПЭПЭШКА** — madam_pepeshka
+- **Мамина Лаборатория Уюта и Вкуса** — laboratoriyamam
+- **Марусин финансовый дневник 🤍** — babkiofMarusssiya
+- **Народные советы** — narodniesoveti
+- **не тереби дао** — dukaliti
+- **Одни расходы** — odnirashody
+- **первой эякулирует бухгалтерия** — buhcumlter
+- **Полезные советы на любой случай** — poleznie_soveti2
+- **Полезные хитрости** — poleznuehitrosti05
+- **Порядок и уют🪄** — poryadok_da_yut
+- **Приятные скидки** — priatnueskidki
+- **Раиса Николаевна дома 🪴** — raisanikolaevnadoma
+- **Рапупупунцель** — rapupupunzel
+- **Ретро кухня. Рецепты СССР👩‍🍳** — retro_retsepty
+- **Рецепты с расчетом калорий бжу** — ideiretseptikov
+- **РЕЦЕПТЫ С ФОТО** — retseptposhagovo
+- **Света | Жизнь в доме и ведение бюджета🏡** — economy800
+- **СЕМЕЙНЫЙ ЖУРНАЛ📚** — vakiseleva_live
+- **Семейный Рукоделкин🧑‍🌾** — my_semia
+- **Советы народной медицины** — narmedic
+- **Советы тёти Тани** — domandfamily
+- **Твоя меркантильная подруга** — merkantilnaya_podruga
+- **Т—Ж** — t_jrnl
+- **Т—Ж Технокульт** — t_technocult
+- **Фитнес и Здоровое Питание** — fitnes_pohudenie
+- **Флай Леди. Взлетаем вместе. FlyLady. Уборка. Порядок в доме** — flyvitebsk
+- **Хобби | Развлечения | Спорт** — sport_hobby
+- **Хобби/Удивительное творчество/Идеи подарков** — udivitelnoe_tvorchestvo
+- **Храни Деньги!** — hranidengi
+- **Чеее ? Где миллион ?** — copilkasamovar
+- **Шкафчик в ванной** — bathroom_cabinet
+- **Шпаргалки для Хозяйки** — shpargalkahozyiki
+- **✨ШОПОГОЛИК НА ДИЕТАХ✨** — shopogolik_na_dietax
+- **❤️Между нами девочками❤️** — MezhduDevochkami6064
+- **🎀 Копилка творческих идей 🎀** — ideas_for_creativity
+- **💥ЖИЗНЬ ОБЫЧНОЙ СЕМЬИ💥** — obo_vsem2024
+- **🪄Полезный сундучок🫧** — syndykremonta
+- **Комфортный Wildberries** *(без публичного @username)*
